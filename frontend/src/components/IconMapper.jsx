@@ -1,0 +1,56 @@
+import {
+  Wind,
+  Wifi,
+  Tv,
+  Bath,
+  Droplets,
+  BellRing,
+  Utensils,
+  Waves,
+  Sparkles,
+  Car,
+  Plane,
+  Shirt,
+  Building2,
+  Users,
+  ShieldCheck,
+  Clock,
+  Sunset,
+  BedDouble,
+  Coffee,
+  Wine,
+  Heart,
+  Briefcase,
+  Star,
+} from 'lucide-react';
+
+const ICONS = {
+  Wind,
+  Wifi,
+  Tv,
+  Bath,
+  Droplets,
+  BellRing,
+  Utensils,
+  Waves,
+  Sparkles,
+  Car,
+  Plane,
+  Shirt,
+  Building2,
+  Users,
+  ShieldCheck,
+  Clock,
+  Sunset,
+  BedDouble,
+  Coffee,
+  Wine,
+  Heart,
+  Briefcase,
+  Star,
+};
+
+export default function IconMapper({ name, size = 20, className = '', style = {} }) {
+  const Icon = ICONS[name] || Sparkles;
+  return <Icon size={size} className={className} style={style} />;
+}
